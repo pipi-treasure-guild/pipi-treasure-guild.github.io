@@ -1,0 +1,26 @@
+:root { color-scheme: dark; --bg: #121310; --gold: #e0bd76; --line: #504839; --text: #f0eadc; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--text); background: var(--bg); font: 1rem/1.85 "Yu Gothic UI","Meiryo",sans-serif; }
+.wrap { width: min(58rem, 100%); margin-inline: auto; padding-inline: clamp(1rem, 5vw, 2rem); }
+header { border-bottom: 1px solid var(--line); }
+header .wrap, nav { display: flex; align-items: center; gap: 1rem; }
+header .wrap { justify-content: space-between; padding-block: 1rem; }
+.brand { color: var(--gold); font-weight: 700; letter-spacing: .12em; }
+nav a { font-size: .9rem; text-decoration: none; color: var(--text); }
+nav a[aria-current], a:hover { text-decoration: underline; text-underline-offset: .4em; }
+a { color: var(--gold); }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.hero { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 3rem; padding-block: clamp(2.5rem,6vw,5rem); }
+h1, h2, p { margin: 0; }
+h1 { font: 500 clamp(3rem,7vw,5.8rem)/1.04 Georgia,serif; letter-spacing: -.045em; }
+.lead { margin-top: 1.4rem; max-width: 36em; }
+.compass { position: relative; width: clamp(6rem,17vw,11rem); aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--line); background: linear-gradient(90deg,transparent 49.7%,var(--line) 50%,transparent 50.3%),linear-gradient(0deg,transparent 49.7%,var(--line) 50%,transparent 50.3%); }
+.compass i { position: absolute; inset: 7% 39%; transform: rotate(25deg); background: linear-gradient(var(--gold) 50%,#695e48 50%); clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%); }
+section, footer { border-top: 1px solid var(--line); padding: 1.5rem 1rem; }
+h2 { font-size: 1.375rem; line-height: 1.5; color: var(--gold); margin-bottom: .5rem; }
+section p { max-width: 44em; }
+footer { padding-bottom: 3rem; }
+.policy { padding-top: clamp(2.4rem,6vw,4rem); }
+.policy h1 { font: 600 clamp(1.65rem,5vw,3rem)/1.4 "Yu Mincho","Meiryo",serif; letter-spacing: .015em; }
+.policy .lead { margin-bottom: 2rem; }
+@media (max-width: 600px) { .hero { grid-template-columns: 1fr; gap: 0; } .compass { display: none; } nav { gap: .8rem; } }
